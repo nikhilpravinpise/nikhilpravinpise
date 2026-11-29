@@ -1,55 +1,27 @@
 {
   "username": "nikhilpravinpise",
-  "generated_at": "2026-11-28T14:13:01Z",
+  "generated_at": "2026-11-29T14:16:37Z",
   "range": {
-    "start": "2025-11-23",
+    "start": "2025-11-30",
+    "end": "2026-11-29"
+  },
+  "total_contributions": 2476,
+  "active_days": 229,
+  "current_streak": {
+    "length": 98,
+    "start": "2026-08-23",
     "end": "2026-11-28"
   },
-  "total_contributions": 2491,
-  "active_days": 234,
-  "current_streak": {
-    "length": 97,
-    "start": "2026-08-23",
-    "end": "2026-11-27"
-  },
   "longest_streak": {
-    "length": 97,
+    "length": 98,
     "start": "2026-08-23",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-11-09",
     "count": 203
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 2
-    },
-    {
-      "date": "2025-11-24",
-      "count": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 2
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 1
-    },
-    {
-      "date": "2025-11-28",
-      "count": 4
-    },
-    {
-      "date": "2025-11-29",
-      "count": 6
-    },
     {
       "date": "2025-11-30",
       "count": 4
@@ -1504,6 +1476,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
